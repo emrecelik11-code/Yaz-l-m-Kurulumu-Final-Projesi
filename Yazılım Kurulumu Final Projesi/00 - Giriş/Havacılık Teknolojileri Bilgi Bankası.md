@@ -12,6 +12,7 @@ Aynı zamanda tüm geliştirme süreci Git ve GitHub üzerinden sürüm kontrol�
 - [[Kompozit Malzemeler]] — Hafiflik, dayanıklılık ve yapısal esneklik sağlayan ileri malzeme çözümleri.
 - [[Milli Muharip Uçak KAAN]] — TUSAŞ tarafından geliştirilen 5. nesil çok rollü savaş uçağı projesi.
 - [[Yerli Motor Projeleri]] — Türkiye'de geliştirilen turboşaft ve turbofan motor çalışmaları.
+  [[Radar Kesit Alanı (RCS)]] — Hava araçlarının radar görünürlüğünü belirleyen temel ölçüt.
 
 ## Proje Bilgisi
 - **Ders:** Yazılım Kurulumu (Final Projesi)
