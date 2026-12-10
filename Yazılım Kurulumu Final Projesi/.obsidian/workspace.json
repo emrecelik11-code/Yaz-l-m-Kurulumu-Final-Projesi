@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hata ve Çözüm Kayıtları"
+              "title": "README"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,25 +188,36 @@
       "bases:Yeni taban oluştur": false
     }
   },
-  "active": "4609a05c952acd53",
+  "active": "8141f28b13725e8b",
   "lastOpenFiles": [
-    "00 - Giriş/Havacılık Teknolojileri Bilgi Bankası.md",
-    "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
-    "09 - Şablonlar/Kavram Şablonu.md",
-    "06 - Türkiye Havacılığı/Milli Muharip Uçak KAAN.md",
-    "04 - Radar ve Aviyonik/AESA Radar Sistemleri.md",
-    "01 - Havacılık Tarihi/Havacılık Tarihi ve Gelişimi.md",
+    "graph-view.png",
+    "grapf.view.png",
     "README.md",
-    "07 - Araştırma Günlüğü/10.12.2026.md",
-    "İlgili Not 1.md",
-    "08 - Kaynakça/Kaynaklar.md",
-    "09 - Şablonlar",
-    "06 - Türkiye Havacılığı/Yerli Motor Projeleri.md",
-    "05 - Havacılık Teknolojileri/Kompozit Malzemeler.md",
+    "00 - Giriş/Havacılık Teknolojileri Bilgi Bankası.md",
+    "05 - Havacılık Teknolojileri/Radar Kesit Alanı (RCS).md",
     "05 - Havacılık Teknolojileri/Stealth Teknolojisi.md",
+    "05 - Havacılık Teknolojileri/Kompozit Malzemeler.md",
+    "09 - Şablonlar/Kavram Şablonu.md",
+    "09 - Şablonlar",
+    "08 - Kaynakça/Kaynaklar.md",
+    "08 - Kaynakça",
+    "07 - Araştırma Günlüğü/Hata ve Çözüm Kayıtları.md",
+    "07 - Araştırma Günlüğü/10.12.2026.md",
+    "07 - Araştırma Günlüğü",
+    "06 - Türkiye Havacılığı/Yerli Motor Projeleri.md",
+    "06 - Türkiye Havacılığı/Milli Muharip Uçak KAAN.md",
+    "06 - Türkiye Havacılığı",
+    "05 - Havacılık Teknolojileri",
+    "04 - Radar ve Aviyonik/AESA Radar Sistemleri.md",
+    "04 - Radar ve Aviyonik",
     "03 - Motor Teknolojileri/Turbofan Motorlar.md",
+    "03 - Motor Teknolojileri",
     "02 - Savaş Uçağı Nesilleri/Savaş Uçağı Nesilleri.md",
+    "02 - Savaş Uçağı Nesilleri",
+    "01 - Havacılık Tarihi/Havacılık Tarihi ve Gelişimi.md",
+    "01 - Havacılık Tarihi",
     "00 - Giriş/README.md",
+    "İlgili Not 1.md",
     "04 - Radar ve Aviyonik/Markdown.md",
     "03 - Motor Teknolojileri/Markdown.md",
     "02 - Savaş Uçağı Nesilleri/Markdown.md",
@@ -214,16 +225,6 @@
     "AESA Radar Sistemleri.md",
     "Turbofan Motorlar.md",
     "Savaş Uçağı Nesilleri.md",
-    "Havacılık Tarihi ve Gelişimi.md",
-    "Hoş geldiniz.md",
-    "09 - Şablonlar",
-    "02 - Savaş Uçağı Nesilleri",
-    "03 - Motor Teknolojileri",
-    "04 - Radar ve Aviyonik",
-    "05 - Havacılık Teknolojileri",
-    "06 - Türkiye Havacılığı",
-    "07 - Araştırma Günlüğü",
-    "08 - Kaynakça",
-    "01 - Havacılık Tarihi"
+    "Havacılık Tarihi ve Gelişimi.md"
   ]
 }
